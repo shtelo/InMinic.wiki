@@ -4,5 +4,5 @@
 
 ## 커맨드
 * [$connect](https://github.com/Shtelo/InMinic/wiki/$connect)
-* $disconnect
-* $tp
+* [$disconnect](https://github.com/Shtelo/InMinic/wiki/%24disconnect)
+* [$tp](https://github.com/Shtelo/InMinic/wiki/%24tp)
